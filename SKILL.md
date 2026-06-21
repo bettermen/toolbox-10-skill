@@ -15,6 +15,13 @@ requires:
     - python3
   env:
     - EASYOCR_MODULE_PATH
+metadata:
+  openclaw:
+    requires:
+      bins:
+        - python3
+      env:
+        - EASYOCR_MODULE_PATH
 ---
 
 # 实用工具匣 — AI 图像处理四合一 Skill
